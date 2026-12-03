@@ -32,6 +32,7 @@
 #include <android/hardware/health/2.0/IHealth.h>
 #include <healthhalutils/HealthHalUtils.h>
 #include <hidl/HidlTransportSupport.h>
+#include <mutex>
 #include <thread>
 #include "battery_listener.h"
 
